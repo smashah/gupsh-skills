@@ -1,4 +1,14 @@
-# Bento Skills
+# Gupsh skills
+
+Install the [Gupsh skill](skills/gupsh/SKILL.md) for gupsh.app email setup and branded drafts.
+
+```sh
+npx skills add smashah/gupsh-skills --skill gupsh
+```
+
+Connect the Gupsh account MCP at `https://api.gupsh.app/account/mcp`. The skill starts with the product's identity, configures the marketing layout and plain email theme, and keeps service mail separate.
+
+## Upstream Bento skill
 
 <img align="right" src="https://app.bentonow.com/brand/logoanim.gif">
 
