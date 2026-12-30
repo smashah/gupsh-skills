@@ -1,6 +1,6 @@
 # Run a voice interview
 
-Use the site's own product and a single realistic situation throughout each comparison. Keep the facts and audience constant. Offer one question per turn with two or three meaningfully different examples and allow a rewrite. Give a recommendation with a short reason. A recommendation or a preselected answer is not consent.
+Use the site's own product and a single realistic situation throughout each comparison. Keep the facts and audience constant. Offer one question per turn with concrete examples and allow a rewrite. Give a recommendation with a short reason. A recommendation or a preselected answer is not consent.
 
 ## 1. Voice
 
@@ -9,6 +9,9 @@ For example, a reporting app might announce a recurring report in these ways.
 - **Helpful guide** (`practical`) — “Need Monday’s figures before the team meets? Pick a time and we’ll have the report ready.”
 - **Personal note** (`personal`) — “If Monday starts with putting the same report together, we can take that off your list.”
 - **Straight to the point** (`concise`) — “Schedule your Monday report once. Get it every week.”
+- **Playful** (`playful`) — “Give your Monday report a head start. Pick a time and we’ll send it for you. ☕”
+
+Offer all four voices. Let the owner use playful for selected types only or as the default. Show the same line with and without an emoji. Save `playfulEmoji` as a boolean on the brand or individual `byType` choice. A type’s choice takes priority. When permitted, use at most one relevant emoji and keep the meaning clear without it. Skip emojis for billing and service. Follow the specific guide’s direction and emoji guidance over a general sample.
 
 Save the chosen `style` and the exact accepted line in `sample`. A free-form answer can be the sample. If its style is unclear, clarify instead of assigning one at random.
 
