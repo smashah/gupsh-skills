@@ -11,7 +11,7 @@ For example, a reporting app might announce a recurring report in these ways.
 - **Straight to the point** (`concise`) — “Schedule your Monday report once. Get it every week.”
 - **Playful** (`playful`) — “Give your Monday report a head start. Pick a time and we’ll send it for you. ☕”
 
-Offer all four voices. Let the owner use playful for selected types only or as the default. Show the same line with and without an emoji. Save `playfulEmoji` as a boolean on the brand or individual `byType` choice. A type’s choice takes priority. When permitted, use at most one relevant emoji and keep the meaning clear without it. Skip emojis for billing and service. Follow the specific guide’s direction and emoji guidance over a general sample.
+Offer all four voices. Let the owner use playful for selected types only or as the default. When permitted, show the same line with and without an emoji. Save `playfulEmoji` as a boolean on the brand or individual `byType` choice. A type’s choice takes priority within the site’s allowed placements. Read `settings.emailEmojis`. A false `subject` forbids emojis in subject lines and preview text. A false `body` forbids them in body copy. Both locations start enabled. Save both booleans together in `patch.emailEmojis` only when the owner chooses placement. Disabled placements take priority over all examples and type preferences. When permitted, use at most one relevant emoji and keep the meaning clear without it. Skip emojis for billing and service. Follow the specific guide’s direction and emoji guidance over a general sample.
 
 Save the chosen `style` and the exact accepted line in `sample`. A free-form answer can be the sample. If its style is unclear, clarify instead of assigning one at random.
 
