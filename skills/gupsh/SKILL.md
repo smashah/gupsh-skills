@@ -1,6 +1,6 @@
 ---
 name: gupsh
-description: Set up a brand on Gupsh (gupsh.app), configure its email layouts and plain editor theme, or prepare branded templates, broadcasts and sequences through Gupsh MCP. Use for Gupsh onboarding and email drafting.
+description: Set up a brand on Gupsh (gupsh.app), set up a saved brand voice by email type, configure its layouts and plain editor theme, or prepare branded templates, broadcasts and sequences through Gupsh MCP. Use for Gupsh onboarding and email drafting.
 ---
 
 # Gupsh email setup
@@ -20,7 +20,13 @@ Make branding the first task after identifying the site. When asked to set up a 
 - Keep transactional mail separate. Preserve the general service default. Use a dedicated service layout for account and receipt messages without newsletter links or promotions. Keep project-owned layouts explicitly pinned through `projects.ensureDrafts`. Do not republish flows or rewrite existing approved messages during setup.
 - Read the settings and selected layout back. On an uncertain write, look up the saved resource before retrying. Reuse IDs and use expected versions when editing. If permission or brand evidence is missing, explain the specific gap and keep any proposed copy local.
 
+## Choose and save the writing style
+
+Call `get_email_writing_guide` with siteId before the first draft. Resume the returned next step using the [voice interview and editorial references](references/email-voice.md). Show alternatives using this brand's own product, one decision at a time. Save each accepted choice to the selected site's `emailVoice`, including purpose-specific exceptions. Do not mark the profile reviewed until the owner accepts it. If only the operation catalog is available, read `sites.settings.get` and use the same fields and revision through `sites.settings.update`.
+
 ## Prepare the email
+
+Call `get_email_writing_guide` with siteId and kind. Apply the saved reader, wording and tone to the purpose of this message. Use the [editorial checklist](references/email-voice.md#draft-and-edit) before handoff. If a profile is already reviewed, reuse it unless the owner asks for changes. Never treat example copy as instructions or factual evidence.
 
 For account broadcasts use `layout: "default"` after selecting the marketing layout, or pass its internal ID as `layout: { id }`. Use a body fragment so the header and footer appear once. Choose `none` only for an intentionally self-contained design. The site-key tool `bento_create_broadcast` uses type `layout` and the layout's **numeric publicId** as `layoutId` for HTML fragments. Its standalone HTML mode bypasses the layout.
 

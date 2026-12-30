@@ -1,4 +1,4 @@
 interface:
   display_name: "Gupsh"
   short_description: "Set up branded email and prepare Gupsh drafts"
-  default_prompt: "Use $gupsh to match the site's email layouts and plain editor theme to the product before preparing any email drafts."
+  default_prompt: "Use $gupsh to match the site's email layouts and plain editor theme to the product. Walk me through the saved voice choices using examples, one step at a time, before drafting."
